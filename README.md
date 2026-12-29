@@ -17,9 +17,9 @@ Initially, I wanted to visually explore how county preferences were changing ove
 
 *A WORD ON MARGINS*
 
-Much of this visual analysis centers on margins, which is the *extra* amount of votes a candidate received relative to their opponent. Consider, for example, a county that only has 10,000 active voters, of which 5,500 vote Republican and 4,500 vote Democrat. One way to portray both results is with two pylons - red and blue - emerging from the county showing each vote total side by side. However, if a Republican candidate only depended on this county to win office, while the initial 4,500 votes they received was indeed necessary, that amount is effectively a wash against the Democrat's 4,500 votes. 
+Much of this visual analysis centers on margins, which is the *extra* amount of votes a candidate received relative to their opponent. Consider, for example, a county that only has 10,000 active voters, of which 5,500 vote Republican and 4,500 vote Democrat. One way to portray both results is with two pylons - red and blue - emerging from the county showing each vote total side by side. 
 
-A more visually succinct way to portray this result would be a single red pole with 1,000 votes, showing the amount the Republican candidate received that put them over the top and allowed them to secure a victory. 
+However, if a Republican candidate only depended on this county to win office, while the initial 4,500 votes they received was indeed necessary, that amount is effectively a wash against the Democrat's 4,500 votes. A more visually succinct way to portray this result would be a single red pole with 1,000 votes, showing the amount the Republican candidate received that put them over the top and allowed them to secure a victory. 
 
 Given that there are 254 counties in Texas and I wished to examine nearly a dozen races over a decade, I chose the simpler version so that the viewer would have a less crowded information to view and wouldn't have to repeatedly perform subtraction equations to determine how well one candidate did over the other. The margin presents that result instantly. 
 
