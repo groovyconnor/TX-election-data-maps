@@ -15,7 +15,7 @@ Polling data: CNN, ABC News, and NBC News, conducted by Edison Research / Nation
 
 ## Method - Texas Election Map
 
-Initially, I wanted to visually explore how county preferences were changing over time. After a cursory review, it appeared there were significant differences between how voters chose higher-profile offices such as President and US Senators, versus lower-profile statewide races. To compare the differences to the latter, I chose Governor and Railroad Commissioner, in years where they applied. 
+Initially, I wanted to visually explore how county preferences were changing over time. After a cursory review, it appeared there were significant differences between how voters chose higher-profile offices such as President and US Senators, versus lower-profile statewide races. To compare the differences to the latter, I chose Governor and Railroad Commissioner, as at least one was consistently available in all of the Presidential and midterm election years. 
 
 *A WORD ON MARGINS*
 
@@ -30,7 +30,11 @@ For the viewer, the margin could be thought of as the extra "enthusiasm" that a 
 
 *WHY A 3D VIEW WAS CHOSEN*
 
-A common criticism of two-dimensional election results maps is that they give the impression that large masses of people statewide are overwhelmingly voting for one candidate or the other. This impression betrays the underlying factor of population density, which would show that small groups of people live in many of those areas. Rural communities tend to favor conservative candidates, while urban communities tend to lean liberal. Critics have put it more simply with the phrase, "land doesn't vote, people do." That why I used a combination of indicators here to show multiple facets of voting at once 
+A common criticism of two-dimensional election results maps is that they give the impression that large masses of people statewide are overwhelmingly voting for one candidate or the other. This impression betrays the underlying factor of population density, which would show that small groups of people live in many of those areas. Rural communities tend to favor conservative candidates, while urban communities tend to lean liberal. Critics have put it more simply with the phrase, "land doesn't vote, people do." That why I used a combination of indicators here to show multiple facets of voting at once:
+
+- Pylon color = candidate who won the county
+- Pylon height = candidate's margin of victory
+- Pylon thickness = relative total votes cast
+- County shading = color indicates which party won all races listed, or whether the results were split
 
 
-Here, I gave thicker pylons to counties that had larger voter turnouts
