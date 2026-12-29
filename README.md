@@ -1,3 +1,8 @@
 # TX-election-data-maps
 
 This repository was created to explore Texas election returns and their trends for the period of 2016-2026. 
+
+## The charts
+ **[3D Map of Texas Elections] (tx_multi_year_map.html)**: winners and vote margins by county
+ **[Where the Electoral Gains Came From](tx_margin_waterfall4.html)**: aggregated margins by county size
+ **[Rise and Fall: Presidential-to-Midterm Vote Changes in Texas](tx_turnout_change)**: changes in total votes by party and county size
