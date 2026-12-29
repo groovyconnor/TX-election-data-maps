@@ -23,6 +23,8 @@ However, if a Republican candidate only depended on this county to win office, w
 
 Given that there are 254 counties in Texas and I wished to examine nearly a dozen races over a decade, I chose the simpler version so that the viewer would have a less crowded information to view and wouldn't have to repeatedly perform subtraction equations to determine how well one candidate did over the other. The margin presents that result instantly. 
 
+For the viewer, the margin could be thought of as the extra "enthusiasm" that a population has for one candidate or the other. In this map, taller pylons will denote increased support in that area, while shorter pylons will indicate that the result was relatively closer to a tie. 
+
 
 *WHY A 3D VIEW WAS CHOSEN*
 
