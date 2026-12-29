@@ -9,7 +9,9 @@ This repository was created to explore Texas election returns and their trends f
 -  **[Estimated Votes by Voter Group, Texas Exit Polls](tx_exit_poll_staircase4.html)**: estimated total party votes by exit polling questions and answers
 
 ## Data Sources
-*Texas Secretary of State; US Census Bureau population estimates; CNN, ABC News, and NBC News, conducted by Edison Research / National Election Pool*
+*Voter results: Texas Secretary of State; 
+County populations: US Census Bureau population estimates; 
+Polling data: CNN, ABC News, and NBC News, conducted by Edison Research / National Election Pool*
 
 ## Method - Texas Election Map
 
