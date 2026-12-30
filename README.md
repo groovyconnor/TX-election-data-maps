@@ -8,6 +8,8 @@ This repository was created to explore Texas election returns and their trends f
 -  **[Rise and Fall: Presidential-to-Midterm Vote Changes in Texas](tx_turnout_change.html)**: changes in total votes by party and county size
 -  **[Estimated Votes by Voter Group, Texas Exit Polls](tx_exit_poll_staircase4.html)**: estimated total party votes by exit polling questions and answers
 
+(Note: much of this analysis focuses on marginal gains, not total votes. For further discussion, please see the Texas Election Map Writeup below.)
+
 ## Data Sources
 *Voter results: Texas Secretary of State; 
 County populations: US Census Bureau population estimates; 
@@ -15,4 +17,4 @@ Polling data: CNN, ABC News, and NBC News, conducted by Edison Research / Nation
 
 ## Methodoloy 
 
-- **[Texas Election Map](Map_writeup.md)**
+- **[Texas Election Map Writeup](Map_writeup.md)**
