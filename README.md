@@ -15,6 +15,6 @@ This repository was created to explore Texas election returns and their trends f
 County populations: US Census Bureau population estimates; 
 Polling data: CNN, ABC News, and NBC News, conducted by Edison Research / National Election Pool*
 
-## Methodoloy 
+## Methodology 
 
 - **[Texas Election Map Writeup](Map_writeup.md)**
